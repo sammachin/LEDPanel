@@ -1,0 +1,8 @@
+{
+  "name": "ipixel",
+  "version": "1.0.0",
+  "description": "BLE client library for iPixel Color LED matrix displays (LED_BLE_)",
+  "keywords": ["ble", "led", "matrix", "ipixel", "pico-w"],
+  "frameworks": "arduino",
+  "platforms": ["raspberrypi"]
+}
